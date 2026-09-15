@@ -1,4 +1,4 @@
-### 👋 Hey, I'm Heesu Shin 
+### 🥇 Hey, I'm Heesu Shin 
 - 💻 Frontend Developer
 - 📧 sinhisu0712@gmail.com
 
